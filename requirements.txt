@@ -1,0 +1,6 @@
+# Project Requirements
+# Add your Python dependencies here
+# Example:
+# flask==2.3.3
+# requests==2.31.0
+# numpy==1.24.3
